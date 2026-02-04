@@ -1,0 +1,89 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{color}
+\usepackage{siunitx}
+\usepackage{pdfpages}
+\usepackage{inputenc}
+\usepackage{mathtools}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{amssymb}
+\usepackage{braket}
+\usepackage{framed}
+\usepackage{bbm}
+\usepackage{dsfont}
+\usepackage{upgreek}
+\usepackage{matlab-prettifier}
+\usepackage{hyperref}
+\usepackage{fancybox}
+\usepackage{xfrac}
+\usepackage{tcolorbox}
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage[dvipsnames]{xcolor, colortbl}
+
+\definecolor{nice_orange}{HTML}{D79921}
+\definecolor{eq_black}{HTML}{32302F}
+\definecolor{tab_black}{HTML}{282828}
+\definecolor{nice_black}{HTML}{282828}
+\definecolor{nice_white}{HTML}{FBF1C7}
+\definecolor{Gray}{gray}{0.85}
+\DeclareMathOperator*{\SumInt}{%
+	\mathchoice%
+    {\ooalign{$\displaystyle\sum$\cr\hidewidth$\displaystyle\int$\hidewidth\cr}}
+    {\ooalign{\raisebox{.14\height}{\scalebox{.7}{$\textstyle\sum$}}\cr\hidewidth$\textstyle\int$\hidewidth\cr}}
+    {\ooalign{\raisebox{.2\height}{\scalebox{.6}{$\scriptstyle\sum$}}\cr$\scriptstyle\int$\cr}}
+    {\ooalign{\raisebox{.2\height}{\scalebox{.6}{$\scriptstyle\sum$}}\cr$\scriptstyle\int$\cr}}
+}
+
+\definecolor{Gray}{gray}{0.85}
+\newcommand{\Lagr}{\mathcal{L}}
+\newcommand{\Hilb}{\mathcal{H}}
+\newcommand{\KHilb}{\mathcal{K}}
+\newcommand{\1}{\mathds{1}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\hH}{\hat{H}}
+\newcommand{\hh}{\hat{h}}
+\newcommand{\hP}{\hat{P}}
+\newcommand{\hX}{\hat{X}}
+\newcommand{\hY}{\hat{Y}}
+\newcommand{\hZ}{\hat{Z}}
+\newcommand{\hL}{\hat{L}}
+\newcommand{\hS}{\hat{S}}
+\newcommand{\Vcoul}{\frac{1}{\left\lvert \vra - \vrb \right\rvert}}
+\newcommand{\hPi}{\hat{\Pi}}
+\newcommand{\On}{\mathcal{O}}
+\newcommand{\Ec}{\mathcal{E}}
+\newcommand{\vra}{\vec{r_1}}
+\newcommand{\vrb}{\vec{r_2}}
+\newcommand{\us}{\uparrow}
+\newcommand{\ds}{\downarrow}
+
+\newcommand{\borbox}[1]{%
+	\begin{tcolorbox}[
+		colback=eq_black!95!nice_orange,
+		colframe=nice_orange!70!black,
+		coltext=nice_white,
+		colbacktitle=nice_orange!100!black,
+		fontupper=\Large\bfseries,
+		fonttitle=\centering\LARGE\bfseries,
+		title={#1}]
+	}
+\newcommand{\eorbox}{\end{tcolorbox}}
+
+\pagecolor{nice_black}
+\color{nice_white}
+\title{Title}
+\author{Name}
+\date{\today}
+
+\begin{document}
+\setlength{\tabcolsep}{10pt} % Default value: 6pt
+\renewcommand{\arraystretch}{1.5} % Default value: 1
+
+
+\maketitle
+
+
+
+\end{document}
